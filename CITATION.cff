@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use GeoEnthalpy-Delta v1.0, please cite the archived software release and the accompanying manuscript."
-title: "GeoEnthalpy-Delta v1.0"
+title: "GeoEnthalpy-Delta"
 type: software
 version: "1.0.0"
 license: MIT
