@@ -3,6 +3,8 @@ message: "If you use GeoEnthalpy-Delta v1.0, please cite the archived software r
 title: "GeoEnthalpy-Delta"
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.21435221"
+url: "https://doi.org/10.5281/zenodo.21435221"
 license: MIT
 authors:
   - family-names: Lorenzo-Trueba
