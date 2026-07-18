@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use GeoEnthalpy-Delta v1.0, please cite the archived software release and the accompanying manuscript."
+title: "GeoEnthalpy-Delta v1.0"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Lorenzo-Trueba
+    given-names: Jorge
+  - family-names: Anderson
+    given-names: William
+  - family-names: Bui
+    given-names: Viet
+  - family-names: Voller
+    given-names: Vaughan R.
+abstract: >-
+  A fixed-grid MATLAB and Python model for idealized coupled subaerial and
+  subaqueous delta evolution with diagnostic alluvial-bedrock transition,
+  shoreline, and delta toe.
+keywords:
+  - delta evolution
+  - enthalpy method
+  - moving-boundary problem
+  - sediment transport
+  - MATLAB
+  - Python

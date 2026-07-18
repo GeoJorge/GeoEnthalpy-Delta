@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Generated outputs
+output/
+tables/
+matlab/output/
+matlab/tables/
+python/output/
+python/tables/
+*.fig
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# MATLAB temporary files
+*.asv
+*.m~
